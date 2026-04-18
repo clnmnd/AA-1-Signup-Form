@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mental Health Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Join Our Mental Wellness Community!</h1>
+
+<form onsubmit="return validateForm()">
+
+<!-- personal info -->
+<h3>Personal Information</h3>
+
+<label>Full Name:</label>
+<input type="text" id="fullName"
+onfocus="this.style.backgroundColor='#badaf7'"
+onblur="this.style.backgroundColor='white'">
+<span id="nameError"></span><br><br>
+
+<label>Birthdate:</label>
+<input type="date" id="birthdate">
+<span id="birthError"></span><br><br>
+
+<label>Sex:</label>
+<input type="radio" name="sex" value="male"> Male
+<input type="radio" name="sex" value="female"> Female
+<span id="sexError"></span><br><br>
+
+<label>Email:</label>
+<input type="email" id="email">
+<span id="emailError"></span><br><br>
+
+
+<!-- acc details--> 
+<h3>Account Details</h3>
+
+<label>Username:</label>
+<input type="text" id="username">
+<span id="userError"></span><br><br>
+
+<label>Password:</label>
+<input type="password" id="password">
+<span id="passError"></span><br><br>
+
+<label>Confirm Password:</label>
+<input type="password" id="confirmPassword">
+<span id="confirmError"></span><br><br>
+
+
+<!--questions -->
+<h3>Mental Health Preferences</h3>
+
+<label>What mental health topic are you most interested in?</label>
+<select id="topic">
+    <option value="">-- choose --</option>
+    <option value="stress">Stress Management</option>
+    <option value="anxiety">Anxiety Awareness</option>
+    <option value="selfcare">Self-Care</option>
+    <option value="mindfulness">Mindfulness</option>
+</select>
+<span id="topicError"></span><br><br>
+
+<label>Which self-care activities do you practice?</label><br>
+<input type="checkbox" name="learn" value="exercise"> Exercise
+<input type="checkbox" name="learn" value="journaling"> Journaling
+<input type="checkbox" name="learn" value="meditation"> Meditation
+<input type="checkbox" name="learn" value="sleep"> Proper Sleep
+<span id="learnError"></span><br><br>
+
+<label>How often do you take time to relax?</label><br>
+<input type="radio" name="frequency" value="daily"> Daily
+<input type="radio" name="frequency" value="weekly"> Weekly
+<input type="radio" name="frequency" value="rarely"> Rarely
+<span id="freqError"></span><br><br>
+
+
+<!-- submit -->
+<button type="submit">Start Your Wellness Journey!</button>
+
+<p id="successMsg"></p>
+
+</form>
+
+<div class="links">
+    <a href="index.html">Back to Home</a>
+    <a href="https://clnmnd.github.io/AA-2_Mindspire/index.html">View Live Website</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
